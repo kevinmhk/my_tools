@@ -45,6 +45,7 @@ categories:
       - xan
   - name: "Cloud & Ops"
     tools:
+      - btop
       - tailscale
   - name: "Databases"
     tools:
